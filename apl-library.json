@@ -1,0 +1,20 @@
+{
+  "name": "dictknife",
+  "package": "dictknife",
+  "version": "1.0.0",
+  "title": "مكتبة dictknife — مكتبة dictknife للغة APL للغة APL",
+  "description": "مكتبة dictknife للغة APL. كلمات عربية للغة APL تلف حزمة dictknife.",
+  "entry": "dictknife_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dictknife"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dictknife"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dictknife"
+}
