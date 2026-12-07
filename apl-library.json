@@ -2,7 +2,7 @@
   "name": "dictknife",
   "package": "dictknife",
   "version": "1.0.0",
-  "title": "مكتبة dictknife — مكتبة dictknife للغة APL للغة APL",
+  "title": "مكتبة dictknife للغة APL",
   "description": "مكتبة dictknife للغة APL. كلمات عربية للغة APL تلف حزمة dictknife.",
   "entry": "dictknife_funcs.py",
   "license": "PSF-2.0",
